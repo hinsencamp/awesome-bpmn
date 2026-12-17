@@ -126,6 +126,10 @@ General-purpose diagramming tools that offer BPMN shape libraries. Useful for qu
 
 - [Temporal](https://temporal.io/) ([GitHub](https://github.com/temporalio/temporal)) - Microservice orchestration platform. Not BPMN-native but widely used for durable workflow execution.
 
+### Rust
+
+- [Sutra](https://github.com/startr-trade/sutra) - Self-hosted BPMN 2.0 and DMN engine written in Rust. Processes consume typed, schema-validated messages from any channel, correlate them, and wait for human decisions.
+
 ---
 
 ## AI + BPMN
